@@ -1,0 +1,7 @@
+/* Using shared styles from index.css for the bottom sheet */
+.sheet-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}

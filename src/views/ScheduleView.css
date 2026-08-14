@@ -1,0 +1,97 @@
+.schedule-view {
+  padding-top: 12px;
+}
+
+.calendar-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+.date-display {
+  text-align: center;
+}
+
+.date-display h2 {
+  margin-bottom: 2px;
+}
+
+.date-display p {
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+
+.icon-btn {
+  padding: 8px;
+  color: var(--text-primary);
+  background-color: var(--bg-elevated);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.daily-plan {
+  margin-top: 16px;
+}
+
+.exercise-list {
+  list-style: none;
+  margin-top: 16px;
+  margin-bottom: 24px;
+}
+
+.exercise-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+  font-size: 16px;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--accent-primary);
+  margin-right: 12px;
+}
+
+.action-buttons {
+  margin-top: 24px;
+}
+
+.btn-action {
+  font-family: inherit;
+  font-weight: 600;
+  padding: 12px 16px;
+  border-radius: var(--border-radius-md);
+  font-size: 14px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid transparent;
+  transition: all 0.2s ease;
+}
+
+.btn-action.grey {
+  background-color: var(--bg-elevated);
+  color: var(--text-secondary);
+  border-color: transparent;
+}
+
+.btn-action.completed {
+  background-color: var(--accent-primary);
+  color: #000;
+  border-color: var(--accent-primary);
+}
+
+.btn-action.skipped {
+  background-color: var(--accent-danger);
+  color: #fff;
+  border-color: var(--accent-danger);
+}
+
+.streak-tab {
+  text-align: center;
+}
